@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BaiTap1</title>
+</head>
+<body>
+    <label for="">Mass Weight</label>
+    <input id="Mw" type="" value="79"><br>
+    <label for="">Mass Height</label>
+    <input id="Mh" type="" value="1.90"><br>
+    <label for="">Join Weight</label>
+    <input id="Jw" type="" value="79"><br>
+    <label for="">Join Height</label>
+    <input id="Jh" type="" value="1.90"><br>
+    <button id="btn" type="button">Nhấn</button>
+    <span id="BMI"></span>
+    <script>
+        var Mw = document.getElementById("Mw").value;
+        var Mh = document.getElementById("Mh").value;
+        var Jw = document.getElementById("Jw").value;
+        var Jh = document.getElementById("Jh").value;
+        var span1 = document.getElementById("BMI");
+        var MBMI = (Mw/(Mh*Mh));
+        var JBMI = (Jw/(Jh*Jh));
+        var btn = document.getElementById("btn");
+        btn.onclick = () =>{
+            Mw = document.getElementById("Mw").value;
+            Mh = document.getElementById("Mh").value;
+            Jw = document.getElementById("Jw").value;
+            Jh = document.getElementById("Jh").value;
+            MBMI = (Mw/(Mh*Mh));
+            JBMI = (Jw/(Jh*Jh));
+            if(MBMI>JBMI)
+                span1.innerHTML = "Mask's BMI is higher than Join's";
+            else 
+                span1.innerHTML = "Join's BMI is higher than Mask's";
+            console.log(MBMI);
+            console.log(JBMI);
+            console.log(MBMI>JBMI);
+        }
+    </script>
+</body>
+</html>
